@@ -10,6 +10,7 @@
    a. in first pass, you will add all the elements into the HashMap
    b. in second pass, you do the search - ie call map.containsKey(x)
 
+<pre><code>
 public int[] twoSum(int[] nums, int target) {
     Map<Integer, Integer> map = new HashMap<>();
     for (int i = 0; i < nums.length; i++) {
@@ -23,6 +24,8 @@ public int[] twoSum(int[] nums, int target) {
     }
     throw new IllegalArgumentException("No two sum solution");
 }
+</pre></code>
+
  
 **3. One pass Hash table technique **
 
@@ -31,6 +34,7 @@ public int[] twoSum(int[] nums, int target) {
    c. Once the condition is met - we are done with our algorithm, we can exit
 
 
+<pre><code>
 public int[] twoSum(int[] nums, int target) {
     Map<Integer, Integer> map = new HashMap<>();
     for (int i = 0; i < nums.length; i++) {
@@ -42,5 +46,6 @@ public int[] twoSum(int[] nums, int target) {
     }
     throw new IllegalArgumentException("No two sum solution");
 } 
+</pre></code>
 
 
