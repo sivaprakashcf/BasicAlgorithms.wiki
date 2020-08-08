@@ -27,7 +27,7 @@ public int[] twoSum(int[] nums, int target) {
 </pre></code>
 
  
-**3. One pass Hash table technique **
+**3. One pass Hash table technique**
 
    a. you will add all the elements into the HashMap only if the condition is not met
    b. condition is checked with the elements already added into the Hash Map
